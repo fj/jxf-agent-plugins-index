@@ -28,11 +28,11 @@
     {
       "name": "mod-jxf-session-title",
       "description": "Names a session from its first prompt with a small model and shows the name above the prompt.",
-      "version": "0.1.20261018170407",
+      "version": "0.1.20261203075518",
       "source": {
         "source": "github",
         "repo": "fj/jxf-agent-plugins-mod-jxf-session-title-claude",
-        "ref": "v0.1.20261018170407"
+        "ref": "v0.1.20261203075518"
       }
     },
     {
